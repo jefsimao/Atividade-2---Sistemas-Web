@@ -1,0 +1,10 @@
+[
+	{
+		"orderId": "o-1001",
+		"clientId": "c-2001",
+		"items": [
+			{ "sku": "SKU-ABC", "qty": 1 }
+		],
+		"totalValue": 120.0
+	}
+]
