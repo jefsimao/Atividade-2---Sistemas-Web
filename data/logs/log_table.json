@@ -1,0 +1,19 @@
+[
+  {
+    "source": "orderReceiver",
+    "orderId": "o-1001",
+    "date": "2025-10-30T10:00:00.000000"
+  },
+  {
+    "source": "routeProcessor",
+    "orderId": "o-1002",
+    "route": "R-ECONOMIC-WH-002",
+    "date": "2025-10-30T10:05:00.000000"
+  },
+  {
+    "source": "orderStatusUpdater",
+    "orderId": "o-1100",
+    "status": "DELIVERED",
+    "date": "2025-10-30T11:00:00.000000"
+  }
+]

@@ -1,0 +1,5 @@
+[
+  { "warehouseId": "WH-001", "name": "Central Warehouse", "latitude": -23.5495, "longitude": -46.6350, "capacity": 9500 },
+  { "warehouseId": "WH-002", "name": "East Warehouse", "latitude": -23.5410, "longitude": -46.6280, "capacity": 8200 },
+  { "warehouseId": "WH-003", "name": "South Warehouse", "latitude": -23.5590, "longitude": -46.6405, "capacity": 11500 }
+]
