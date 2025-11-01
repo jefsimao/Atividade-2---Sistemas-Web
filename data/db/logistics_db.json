@@ -1,0 +1,21 @@
+[
+  {
+    "orderId": "o-1001",
+    "status": "IN_PREPARATION",
+    "route": null
+  },
+  {
+    "orderId": "o-1002",
+    "status": "IN_TRANSIT",
+    "route": "R-ECONOMIC-WH-002",
+    "warehouseId": "WH-002",
+    "warehouseName": "East Warehouse"
+  },
+  {
+    "orderId": "o-1100",
+    "status": "DELIVERED",
+    "route": "R-PREMIUM-WH-001",
+    "warehouseId": "WH-001",
+    "warehouseName": "Central Warehouse"
+  }
+]

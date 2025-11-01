@@ -1,0 +1,19 @@
+[
+  {
+    "type": "NEW_ORDER",
+    "orderId": "o-1001",
+    "when": "2025-10-30T10:00:00.000000"
+  },
+  {
+    "type": "ORDER_PROCESSED",
+    "orderId": "o-1002",
+    "route": "R-ECONOMIC-WH-002",
+    "when": "2025-10-30T10:05:00.000000"
+  },
+  {
+    "type": "STATUS_UPDATED",
+    "orderId": "o-1100",
+    "status": "DELIVERED",
+    "when": "2025-10-30T11:00:00.000000"
+  }
+]
